@@ -19,11 +19,39 @@ const Hero = () => {
                         Donate Now
                     </button>
                     <button className="flex items-center gap-2 text-gray-700 hover:text-green-700 transition">
-                        <span className="w-10 h-10 flex items-center justify-center bg-yellow-200 rounded-full shadow">
-                            ▶
-                        </span>
-                        <span>Learn about us</span>
-                    </button>
+                        <div className="relative">
+          {/* Main Play Button - Center */}
+            <div className="w-12 h-12 bg-yellow-300 rounded-full flex items-center justify-center cursor-pointer hover:bg-yellow-200 transition-colors z-10">
+            {/* Play Icon */}
+            
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M8 5v14l11-7z" fill="#000" />
+              </svg>
+            </div>
+
+            {/* Circular Text */}
+            <div className="absolute -inset-9 rounded-full flex items-center justify-center">
+              <svg className="w-full h-full" viewBox="0 0 120 120">
+                <defs>
+                  <path
+                    id="circle-path"
+                    d="M 60, 60 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0"
+                    fill="none"
+                    stroke="none"
+                  />
+                </defs>
+                <text
+                  className="text-xs font-medium fill-gray-600 text-center"
+                  style={{ fontSize: '14px', letterSpacing: '3px', }}
+                  >
+                  <textPath href="#circle-path" startOffset="0%">
+                    Learn about us  Watch this video  
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+          </div>
+</button>
                 </div>
                 <div className="mt-10 flex gap-6 text-gray-500">
                     <a href="#">Youtube</a>
