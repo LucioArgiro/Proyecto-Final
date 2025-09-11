@@ -20,11 +20,11 @@ const Soporte = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
           {/* Card 1 */}
-          <div className="bg-white shadow-md">
+          <div className="bg-white">
             <img 
               src="/image/Covid19.jpg" 
               alt="Covid-19" 
-              className="w-full h-60 object-cover"
+              className="w-full h-60 object-cover object-[25%_75%]"
             />
             <div className="p-4">
               <p className="font-semibold text-lg">Covid - 19</p>
