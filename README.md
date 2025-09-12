@@ -8,7 +8,7 @@ Este es el proyecto final desarrollado con **React + Vite**.
 - TailwindCSS
 
 ## 📸 Captura del Proyecto
-Agrega aquí una imagen del proyecto para mostrar su diseño final.
+Agrega aquí una imagen del proyecto para mostrar su diseño final
 
 Ejemplo:
 
