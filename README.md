@@ -20,3 +20,14 @@ Agrega aquí una captura para mostrar el diseño final:
 ![Vista previa del proyecto](./public/image/Captura.png)  
 
 ---
+
+## 🌍 Deploy del proyecto  
+
+El proyecto está desplegado en **Vercel** y disponible en el siguiente enlace:  
+
+👉 [Ver Proyecto Online](https://proyecto-final-lucio-argiros-projects.vercel.app/)  
+
+---
+
+✨ **Autor:** *Lucio Alejandro Argiro*  
+📌 Proyecto Final – Desarrollo Frontend con **React + Vite + TailwindCSS**  
