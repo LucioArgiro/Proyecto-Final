@@ -25,7 +25,7 @@ Agrega aquí una captura para mostrar el diseño final:
 
 El proyecto está desplegado en **Vercel** y disponible en el siguiente enlace:  
 
-👉 [Ver Proyecto Online](https://proyecto-final-lucio-argiros-projects.vercel.app/)  
+👉 [Ver Proyecto Online](https://proyectofinal-lucio.netlify.app/) 
 
 ---
 
